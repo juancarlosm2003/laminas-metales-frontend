@@ -99,7 +99,7 @@ export default function Login() {
           <div className="login-form-card">
             <div className="login-form-header">
               <p className="login-form-kicker">Acceso seguro</p>
-              <h2>Iniciar sesión VERCEL NUEVO</h2>
+              <h2>Iniciar sesión</h2>
               <span>Ingresa con tu usuario del sistema.</span>
             </div>
 
